@@ -12,3 +12,5 @@
   - A: add hub + module card first
 - [x] Q (01M89Z7M70P7X2XQVAQPFEFE8J): Addressables, VContainer, UniTask, PrimeTween and Newtonsoft are not in Packages/manifest.json, so no Addressables group can be made — options: add a stack-install card / install them in this card; default used: not installed, no group, no scene
   - A: add a stack-install card
+- [ ] Q (01M89Z7M761MT5JGXX11YGPK6Y): Signals placed in the existing package com.gamebox.core (assembly Gamebox.Core) — context: card asks to record the chosen package; no new package created
+- [ ] Q (01M89Z7M761MT5JGXX11YGPK6Y): Should a subscriber that throws stop the remaining subscribers from receiving the signal? — context: today an exception in one listener propagates to the publisher and later listeners miss that signal; default used: no isolation (not in card)
