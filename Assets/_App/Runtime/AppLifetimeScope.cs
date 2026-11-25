@@ -14,6 +14,7 @@ namespace Gamebox.App
         protected override void Configure(IContainerBuilder builder)
         {
             builder.Register<ISceneNavigator, SceneNavigator>(Lifetime.Singleton).WithParameter(_hubScene);
+            builder.Register<GameplaySignalBus>(Lifetime.Singleton).AsImplementedInterfaces();
         }
     }
 }
