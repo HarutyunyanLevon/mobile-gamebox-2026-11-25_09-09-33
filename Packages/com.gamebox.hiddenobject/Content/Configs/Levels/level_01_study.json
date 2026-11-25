@@ -1,0 +1,29 @@
+{
+  "levelId": "study",
+  "sceneArtKey": "hiddenobject/levels/study/scene",
+  "sceneBounds": { "x": 0, "y": 0, "width": 1080, "height": 1920 },
+  "findListStyle": "pictures",
+  "items": [
+    {
+      "id": "magnifier",
+      "displayNameKey": "hiddenobject.item.magnifier",
+      "spriteKey": "hiddenobject/items/magnifier",
+      "position": { "x": 240, "y": 520 },
+      "hitArea": { "width": 120, "height": 120 }
+    },
+    {
+      "id": "pocket_watch",
+      "displayNameKey": "hiddenobject.item.pocket_watch",
+      "spriteKey": "hiddenobject/items/pocket_watch",
+      "position": { "x": 780, "y": 1100 },
+      "hitArea": { "width": 100, "height": 100 }
+    },
+    {
+      "id": "letter",
+      "displayNameKey": "hiddenobject.item.letter",
+      "spriteKey": "hiddenobject/items/letter",
+      "position": { "x": 540, "y": 1500 },
+      "hitArea": { "width": 140, "height": 90 }
+    }
+  ]
+}

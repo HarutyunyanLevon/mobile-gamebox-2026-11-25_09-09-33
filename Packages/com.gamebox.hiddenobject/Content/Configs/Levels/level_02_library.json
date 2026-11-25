@@ -1,0 +1,29 @@
+{
+  "levelId": "library",
+  "sceneArtKey": "hiddenobject/levels/library/scene",
+  "sceneBounds": { "x": 0, "y": 0, "width": 1080, "height": 1920 },
+  "findListStyle": "silhouettes",
+  "items": [
+    {
+      "id": "candle",
+      "displayNameKey": "hiddenobject.item.candle",
+      "spriteKey": "hiddenobject/items/candle",
+      "position": { "x": 160, "y": 340 },
+      "hitArea": { "width": 80, "height": 160 }
+    },
+    {
+      "id": "key",
+      "displayNameKey": "hiddenobject.item.key",
+      "spriteKey": "hiddenobject/items/key",
+      "position": { "x": 900, "y": 820 },
+      "hitArea": { "width": 110, "height": 70 }
+    },
+    {
+      "id": "book",
+      "displayNameKey": "hiddenobject.item.book",
+      "spriteKey": "hiddenobject/items/book",
+      "position": { "x": 480, "y": 1320 },
+      "hitArea": { "width": 130, "height": 100 }
+    }
+  ]
+}
