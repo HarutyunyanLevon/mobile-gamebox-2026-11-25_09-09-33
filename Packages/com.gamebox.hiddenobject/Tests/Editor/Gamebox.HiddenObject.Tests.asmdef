@@ -6,7 +6,8 @@
         "UnityEditor.TestRunner",
         "Gamebox.HiddenObject",
         "Gamebox.Core",
-        "VContainer"
+        "VContainer",
+        "UniTask"
     ],
     "includePlatforms": [
         "Editor"

@@ -8,6 +8,7 @@
     "name": "Levon"
   },
   "dependencies": {
-    "com.gamebox.core": "0.1.0"
+    "com.gamebox.core": "0.1.0",
+    "com.unity.addressables": "4.2.0"
   }
 }
