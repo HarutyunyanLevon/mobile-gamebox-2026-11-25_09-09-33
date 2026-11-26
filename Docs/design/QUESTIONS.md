@@ -12,14 +12,31 @@
   - A: add hub + module card first
 - [x] Q (01M89Z7M70P7X2XQVAQPFEFE8J): Addressables, VContainer, UniTask, PrimeTween and Newtonsoft are not in Packages/manifest.json, so no Addressables group can be made — options: add a stack-install card / install them in this card; default used: not installed, no group, no scene
   - A: add a stack-install card
-- [ ] Q (01M89Z7M761MT5JGXX11YGPK6Y): Signals placed in the existing package com.gamebox.core (assembly Gamebox.Core) — context: card asks to record the chosen package; no new package created
-- [ ] Q (01M89Z7M761MT5JGXX11YGPK6Y): Should a subscriber that throws stop the remaining subscribers from receiving the signal? — context: today an exception in one listener propagates to the publisher and later listeners miss that signal; default used: no isolation (not in card)
-- [ ] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): Level configs live in the package folder `Packages/com.gamebox.hiddenobject/Content/Configs/Levels/`, levels list at `Content/Configs/LevelsList.json` — context: card said `Content/Configs/Levels/` without saying package or project root; default used: package folder
-- [ ] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): Hit area is an axis-aligned rectangle `{width, height}` centred on the item position; should it also have to lie inside the scene bounds? — context: shape not specified; default used: rectangle, only the item position is bounds-checked
-- [ ] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): Should the art key check also confirm the key resolves in Addressables? — context: default used: presence only (missing or empty fails), so no gray-box placeholder assets were added
-- [ ] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): Where should the project-wide config test live? — context: none existed; default used: `LevelConfigFilesTests` in the Hidden Object editor test assembly, enumerating the levels folder
-- [ ] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): Is a level file that the levels list does not reference an error? — context: default used: not an error (each file is still validated by the config test)
-- [ ] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): How should levels load on device? — context: the loader reads the package folder with File IO, which exists only in the Editor; device needs the JSON as Addressables TextAssets and async loading (UniTask not installed); default used: Editor-only loader marked as a shortcut, to be swapped when the core loop is built
-- [ ] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): Validation always throws, but Docs/CODING_STANDARDS.md says configs fail safe on device (log and fall back) — context: card said throw immediately with no fallback; default used: throw everywhere; which rule wins on device?
-- [ ] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): Validation also requires `levelId` and each item `id` to be present, and the levels list to be non-empty with no blank entries — context: not listed in the card's rules, added so duplicate-id and play-order checks are meaningful; unknown `findListStyle` fails as the card asked
-- [ ] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): The game scene's plain VContainer LifetimeScope was switched to the new HiddenObjectLifetimeScope (same object, Canvas auto-inject kept) to register the loader — context: card asked for VContainer registration but the package had no scope class; confirm this is the scope the core loop should extend
+- [x] Q (01M89Z7M761MT5JGXX11YGPK6Y): Signals placed in the existing package com.gamebox.core (assembly Gamebox.Core) — context: card asks to record the chosen package; no new package created
+  - A: add new package if needed
+- [x] Q (01M89Z7M761MT5JGXX11YGPK6Y): Should a subscriber that throws stop the remaining subscribers from receiving the signal? — context: today an exception in one listener propagates to the publisher and later listeners miss that signal; default used: no isolation (not in card)
+  - A: yes it should
+- [x] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): Level configs live in the package folder `Packages/com.gamebox.hiddenobject/Content/Configs/Levels/`, levels list at `Content/Configs/LevelsList.json` — context: card said `Content/Configs/Levels/` without saying package or project root; default used: package folder
+  - A: place it where it belongs better
+- [x] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): Hit area is an axis-aligned rectangle `{width, height}` centred on the item position; should it also have to lie inside the scene bounds? — context: shape not specified; default used: rectangle, only the item position is bounds-checked
+  - A: yes
+- [x] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): Should the art key check also confirm the key resolves in Addressables? — context: default used: presence only (missing or empty fails), so no gray-box placeholder assets were added
+  - A: yes
+- [x] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): Where should the project-wide config test live? — context: none existed; default used: `LevelConfigFilesTests` in the Hidden Object editor test assembly, enumerating the levels folder
+  - A: right now is a good place
+- [x] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): Is a level file that the levels list does not reference an error? — context: default used: not an error (each file is still validated by the config test)
+  - A: file is validated, error is shown, but not game crash
+- [x] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): How should levels load on device? — context: the loader reads the package folder with File IO, which exists only in the Editor; device needs the JSON as Addressables TextAssets and async loading (UniTask not installed); default used: Editor-only loader marked as a shortcut, to be swapped when the core loop is built
+  - A: leave it as is for now
+- [x] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): Validation always throws, but Docs/CODING_STANDARDS.md says configs fail safe on device (log and fall back) — context: card said throw immediately with no fallback; default used: throw everywhere; which rule wins on device?
+  - A: throw with fallback
+- [x] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): Validation also requires `levelId` and each item `id` to be present, and the levels list to be non-empty with no blank entries — context: not listed in the card's rules, added so duplicate-id and play-order checks are meaningful; unknown `findListStyle` fails as the card asked
+  - A: leave validation as is
+- [x] Q (01M8ACVBMEQHY2RRV3GQ2BK84Z): The game scene's plain VContainer LifetimeScope was switched to the new HiddenObjectLifetimeScope (same object, Canvas auto-inject kept) to register the loader — context: card asked for VContainer registration but the package had no scope class; confirm this is the scope the core loop should extend
+  - A: this is the scope the core loop should extend
+- [ ] Q (01M89Z7M7NAEKNA0XTQ4N4SS2K): Level config schema: the existing one was used (`sceneArtKey` = background, `spriteKey` = item art) and only a required int `sortingOrder` was added; an empty item list is now valid and a missing position now fails — context: card 01M89Z7M7EWX9Y9K65KXDRG2CF not available; default used: extend the existing schema
+- [ ] Q (01M89Z7M7NAEKNA0XTQ4N4SS2K): No Loading/Playing state exists, so `LevelLoadingEntryPoint` (VContainer async start) builds the level when the scene opens and always picks the first level in LevelsList.json — context: no state machine or level select yet; options: state machine card / keep; default used: entry point awaiting the builder
+- [ ] Q (01M89Z7M7NAEKNA0XTQ4N4SS2K): Item positions are in scene space (`sceneBounds` units, y up from the bottom-left) mapped onto the background, not screen pixels — context: screen size and aspect drift is an open risk; default used: scene space, so an item keeps its spot on the background
+- [ ] Q (01M89Z7M7NAEKNA0XTQ4N4SS2K): Moody per-room lighting is not built — context: art is gray-box; default used: deferred to the art pass
+- [ ] Q (01M89Z7M7NAEKNA0XTQ4N4SS2K): When one item's sprite fails to load, that item is skipped with an error and the rest of the level builds; if the background or a view prefab fails, the build stops after the error — options: skip item / abort the level; default used: skip item
+- [ ] Q (01M89Z7M7NAEKNA0XTQ4N4SS2K): The background draws at sorting order -32768 (set in its prefab), so any item order from JSON draws above it; should item sorting orders have an allowed range? — context: card gives no range; default used: any int
