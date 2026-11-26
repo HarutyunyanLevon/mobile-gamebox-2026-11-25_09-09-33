@@ -15,6 +15,48 @@ MonoBehaviour:
   m_GroupName: HiddenObject
   m_GUID: 2c10fb6078b7bc94bb437d3a0da259ab
   m_SerializeEntries:
+  - m_GUID: 036aede78618fe548bbf24ae07f65c9c
+    m_Address: HiddenObject/BackgroundView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 037f3640aaaa86b439630f6ee4ec9f3d
+    m_Address: hiddenobject/items/letter
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 09c0d4aeb5152c748b0cf4ac132f3036
+    m_Address: hiddenobject/items/magnifier
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 14fe2dc665124894c8e4e029e8179504
+    m_Address: hiddenobject/levels/library/scene
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 156d9d6430e93c248902b6a6d8646d68
+    m_Address: hiddenobject/items/book
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 34ef4d5790cdef04e82d0b3823f57cce
+    m_Address: hiddenobject/levels/study/scene
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 4ff12f27d895edc40bcbb6d12f75dca9
+    m_Address: hiddenobject/items/candle
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 6db95998a099fe7478a0018d9972fe9f
     m_Address: HiddenObject/Game
     m_ReadOnly: 0
@@ -26,6 +68,24 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels:
     - module
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 991c5bc3d9f4cc5448efb9b42208a829
+    m_Address: HiddenObject/ItemView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: cf6c5d549ee3c0b4d96080d2b625d242
+    m_Address: hiddenobject/items/pocket_watch
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: f16aeda12037a2d4bb5a35b72cb07782
+    m_Address: hiddenobject/items/key
+    m_ReadOnly: 0
+    m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid: 
   m_ReadOnly: 0
