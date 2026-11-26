@@ -1,11 +1,11 @@
 {
   "dependencies": {
     "com.cysharp.unitask": {
-      "version": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask#2.5.10",
+      "version": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask#2.5.11",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "7c0f199fe0d3fc528024488ccd671e6c7b27745b"
+      "hash": "2e993ff18f28c931602a07292df0b0804eebef99"
     },
     "com.gamebox.cheats": {
       "version": "file:com.gamebox.cheats",
@@ -34,7 +34,8 @@
       "depth": 0,
       "source": "embedded",
       "dependencies": {
-        "com.gamebox.core": "0.1.0"
+        "com.gamebox.core": "0.1.0",
+        "com.unity.addressables": "4.2.0"
       }
     },
     "com.gamebox.ui": {
