@@ -38,9 +38,10 @@ namespace Gamebox.HiddenObject
 
         private void ValidateItems()
         {
-            if (Items == null || Items.Count == 0)
+            // An empty list is valid: the level shows only its background.
+            if (Items == null)
             {
-                throw ConfigValidation.Fail(ItemsField, "must list at least one item");
+                throw ConfigValidation.Fail(ItemsField, "is missing");
             }
 
             var ids = new HashSet<string>();

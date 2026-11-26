@@ -22,9 +22,9 @@ namespace Gamebox.HiddenObject.Tests
             ""findListStyle"": ""names"",
             ""items"": [
                 { ""id"": ""a"", ""displayNameKey"": ""item.a"", ""spriteKey"": ""test/a"",
-                  ""position"": { ""x"": 10, ""y"": 20 }, ""hitArea"": { ""width"": 5, ""height"": 5 } },
+                  ""position"": { ""x"": 10, ""y"": 20 }, ""sortingOrder"": 2, ""hitArea"": { ""width"": 5, ""height"": 5 } },
                 { ""id"": ""b"", ""displayNameKey"": ""item.b"", ""spriteKey"": ""test/b"",
-                  ""position"": { ""x"": 50, ""y"": 150 }, ""hitArea"": { ""width"": 5, ""height"": 5 } }
+                  ""position"": { ""x"": 50, ""y"": 150 }, ""sortingOrder"": 1, ""hitArea"": { ""width"": 5, ""height"": 5 } }
             ]
         }";
 
@@ -62,7 +62,7 @@ namespace Gamebox.HiddenObject.Tests
         [Test]
         public void EmptySpriteKey_Throws()
         {
-            AssertLoadFails(level => level["items"][1]["spriteKey"] = "", "items[1].spriteKey");
+            AssertLoadFails(level => level["items"][1]["spriteKey"] = "", "items[1] 'b'.spriteKey");
         }
 
         [Test]
@@ -74,13 +74,35 @@ namespace Gamebox.HiddenObject.Tests
         [Test]
         public void ItemOutsideBounds_Throws()
         {
-            AssertLoadFails(level => level["items"][0]["position"]["x"] = OutsideBounds, "items[0].position");
+            AssertLoadFails(level => level["items"][0]["position"]["x"] = OutsideBounds, "items[0] 'a'.position");
         }
 
         [Test]
-        public void EmptyItemList_Throws()
+        public void MissingPosition_ThrowsNamingItem()
         {
-            AssertLoadFails(level => level["items"] = new JArray(), "items");
+            AssertLoadFails(level => ((JObject)level["items"][1]).Remove("position"), "items[1] 'b'.position");
+        }
+
+        [Test]
+        public void MissingSortingOrder_ThrowsNamingItem()
+        {
+            AssertLoadFails(level => ((JObject)level["items"][0]).Remove("sortingOrder"), "items[0] 'a'.sortingOrder");
+        }
+
+        [Test]
+        public void MissingItemList_Throws()
+        {
+            AssertLoadFails(level => level.Remove("items"), "items");
+        }
+
+        [Test]
+        public void EmptyItemList_Loads()
+        {
+            JObject level = JObject.Parse(ValidLevelJson);
+            level["items"] = new JArray();
+            WriteLevel(LevelFile, level);
+
+            Assert.IsEmpty(_loader.LoadLevel(LevelFile).Items);
         }
 
         [Test]

@@ -9,6 +9,7 @@
       "displayNameKey": "hiddenobject.item.magnifier",
       "spriteKey": "hiddenobject/items/magnifier",
       "position": { "x": 240, "y": 520 },
+      "sortingOrder": 1,
       "hitArea": { "width": 120, "height": 120 }
     },
     {
@@ -16,6 +17,7 @@
       "displayNameKey": "hiddenobject.item.pocket_watch",
       "spriteKey": "hiddenobject/items/pocket_watch",
       "position": { "x": 780, "y": 1100 },
+      "sortingOrder": 2,
       "hitArea": { "width": 100, "height": 100 }
     },
     {
@@ -23,6 +25,7 @@
       "displayNameKey": "hiddenobject.item.letter",
       "spriteKey": "hiddenobject/items/letter",
       "position": { "x": 540, "y": 1500 },
+      "sortingOrder": 3,
       "hitArea": { "width": 140, "height": 90 }
     }
   ]

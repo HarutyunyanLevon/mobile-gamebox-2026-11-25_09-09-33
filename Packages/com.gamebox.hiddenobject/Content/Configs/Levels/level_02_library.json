@@ -9,6 +9,7 @@
       "displayNameKey": "hiddenobject.item.candle",
       "spriteKey": "hiddenobject/items/candle",
       "position": { "x": 160, "y": 340 },
+      "sortingOrder": 1,
       "hitArea": { "width": 80, "height": 160 }
     },
     {
@@ -16,6 +17,7 @@
       "displayNameKey": "hiddenobject.item.key",
       "spriteKey": "hiddenobject/items/key",
       "position": { "x": 900, "y": 820 },
+      "sortingOrder": 2,
       "hitArea": { "width": 110, "height": 70 }
     },
     {
@@ -23,6 +25,7 @@
       "displayNameKey": "hiddenobject.item.book",
       "spriteKey": "hiddenobject/items/book",
       "position": { "x": 480, "y": 1320 },
+      "sortingOrder": 3,
       "hitArea": { "width": 130, "height": 100 }
     }
   ]
